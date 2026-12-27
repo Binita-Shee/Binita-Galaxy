@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Binita's Solar System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="stars"></div>
+
+    <!-- WELCOME -->
+    <section id="welcome">
+        <div class="welcome-content">
+            <p class="small-text">WELCOME TO MY UNIVERSE</p>
+            <h1>BINITA'S <span>GALAXY</span></h1>
+            <p>Every planet has a story. Every star has a dream.</p>
+            <button onclick="enterGalaxy()">EXPLORE MY UNIVERSE ✨</button>
+        </div>
+    </section>
+
+    <!-- SOLAR SYSTEM -->
+    <main id="universe">
+
+        <header>
+            <h2>BINITA'S <span>UNIVERSE</span></h2>
+            <p>Explore my world through the planets</p>
+        </header>
+
+        <section class="solar-area">
+            <div class="orbit orbit-1">
+                <div class="planet mercury" onclick="goTo('about')">
+                    <span>ABOUT</span>
+                </div>
+            </div>
+
+            <div class="orbit orbit-2">
+                <div class="planet venus" onclick="goTo('skills')">
+                    <span>SKILLS</span>
+                </div>
+            </div>
+
+            <div class="orbit orbit-3">
+                <div class="planet earth" onclick="goTo('projects')">
+                    <span>PROJECTS</span>
+                </div>
+            </div>
+
+            <div class="orbit orbit-4">
+                <div class="planet mars" onclick="goTo('certificates')">
+                    <span>CERTIFICATES</span>
+                </div>
+            </div>
+
+            <div class="orbit orbit-5">
+                <div class="planet jupiter" onclick="goTo('contact')">
+                    <span>CONTACT</span>
+                </div>
+            </div>
+
+            <div class="sun" onclick="goHome()">☀</div>
+        </section>
+
+        <p class="instruction">✦ Click any planet to explore ✦</p>
+
+        <!-- ABOUT -->
+        <section class="info-section" id="about">
+            <p class="section-label">01 / ABOUT ME</p>
+            <h2>Meet The <span>Explorer</span></h2>
+            <div class="glass-card">
+                <h3>Hi, I'm Binita Shee 👩‍💻</h3>
+                <p>
+                    I am a BCA student at Chandannagar Institute of
+                    Management & Technology.
+                </p>
+                <p>
+                    I love learning programming, creating websites
+                    and exploring emerging technologies.
+                </p>
+                <p class="highlight">Learning today, building tomorrow.</p>
+            </div>
+            <button class="back-button" onclick="goHome()">↑ Back to Galaxy</button>
+        </section>
+
+        <!-- SKILLS -->
+        <section class="info-section" id="skills">
+            <p class="section-label">02 / MY SKILLS</p>
+            <h2>My <span>Universe of Skills</span></h2>
+            <div class="skill-grid">
+                <div class="skill-card">C Programming</div>
+                <div class="skill-card">C++</div>
+                <div class="skill-card">Java</div>
+                <div class="skill-card">Python</div>
+                <div class="skill-card">HTML</div>
+                <div class="skill-card">CSS</div>
+                <div class="skill-card">JavaScript</div>
+                <div class="skill-card">Networking</div>
+                <div class="skill-card">Database Management</div>
+            </div>
+            <button class="back-button" onclick="goHome()">↑ Back to Galaxy</button>
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="info-section" id="projects">
+            <p class="section-label">03 / MY PROJECTS</p>
+            <h2>My <span>Creative Works</span></h2>
+
+            <div class="project-grid">
+                <div class="project-card">
+                    <h3>🎮 Tic-Tac-Toe</h3>
+                    <p>An interactive game project.</p>
+                </div>
+                <div class="project-card">
+                    <h3>🔊 Text to Voice</h3>
+                    <p>Converts written text into speech.</p>
+                </div>
+                <div class="project-card">
+                    <h3>🧮 Simple Calculator</h3>
+                    <p>A calculator for mathematical operations.</p>
+                </div>
+                <div class="project-card">
+                    <h3>📝 To-Do List</h3>
+                    <p>A simple daily task organizer.</p>
+                </div>
+                <div class="project-card">
+                    <h3>🕒 Analog Clock</h3>
+                    <p>A clock built with web technologies.</p>
+                </div>
+                <div class="project-card">
+                    <h3>🍕 Pizza Landing Page</h3>
+                    <p>A modern restaurant landing page.</p>
+                </div>
+                <div class="project-card">
+                    <h3>💡 Lamp Toggle Login</h3>
+                    <p>An interactive lamp-themed login UI.</p>
+                </div>
+            </div>
+            <button class="back-button" onclick="goHome()">↑ Back to Galaxy</button>
+        </section>
+
+        <!-- CERTIFICATES -->
+        <section class="info-section" id="certificates">
+            <p class="section-label">04 / MY CERTIFICATES</p>
+            <h2>My <span>Achievements</span></h2>
+
+            <div class="certificate-grid">
+                <div class="certificate-card">
+                    <h3>Python Essentials 1</h3>
+                    <img src="assets/certificates/python-essentials-1.jpeg" alt="Python Essentials 1 Certificate">
+                </div>
+
+                <div class="certificate-card">
+                    <h3>Python Essentials 2</h3>
+                    <img src="assets/certificates/python-essentials-2.jpeg" alt="Python Essentials 2 Certificate">
+                </div>
+
+                <div class="certificate-card">
+                    <h3>AI for All</h3>
+                    <img src="assets/certificates/ai-for-all.jpeg" alt="AI for All Certificate">
+                </div>
+            </div>
+            <button class="back-button" onclick="goHome()">↑ Back to Galaxy</button>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="info-section" id="contact">
+            <p class="section-label">05 / CONTACT</p>
+            <h2>Let's <span>Connect</span></h2>
+
+            <div class="glass-card">
+                <h3>Thank you for exploring my universe! 💜</h3>
+                <p>Let's connect and learn together.</p>
+                <div class="contact-links">
+                    <a href="https://github.com/Binita-Shee" target="_blank">GitHub</a>
+                    <a href="https://www.linkedin.com/in/binita-shee-593977315" target="_blank">LinkedIn</a>
+                </div>
+            </div>
+            <button class="back-button" onclick="goHome()">↑ Back to Galaxy</button>
+        </section>
+
+        <footer>Made with 💜 by Binita Shee | 2026</footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
